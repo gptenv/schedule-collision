@@ -13,3 +13,7 @@ The MCP endpoint at /mcp provides a free example tool. GET /health reports readi
 Run npm ci, then npm run dev. Deploy with npm run deploy. Configure PAY_TO as a Worker variable only after confirming the recipient. Never commit wallet credentials.
 
 MIT licensed. Support jeremy@jeremycarter.ca.
+
+## Hosted endpoint
+
+The live service runs on the shared Cloudflare Worker at https://gptenv-x402-catalog.defcronyke.workers.dev/utilities/schedule-collision. Append /health, /example, /mcp or /v1/analyze to that base URL. Paid calls remain disabled until a fresh recipient is configured. The hosting source is https://github.com/gptenv/x402-services/tree/main/utilities/schedule-collision.
