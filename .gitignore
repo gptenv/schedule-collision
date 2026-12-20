@@ -2,3 +2,4 @@ node_modules/
 .cloudflare/
 .dev.vars*
 .env*
+node_modules
