@@ -17,3 +17,5 @@ MIT licensed. Support jeremy@jeremycarter.ca.
 ## Hosted endpoint
 
 The live service runs on the shared Cloudflare Worker at https://gptenv-x402-catalog.defcronyke.workers.dev/utilities/schedule-collision. Append /health, /example, /mcp or /v1/analyze to that base URL. Paid calls remain disabled until a fresh recipient is configured. The hosting source is https://github.com/gptenv/x402-services/tree/main/utilities/schedule-collision.
+
+Directory submission information is available at [ToolIndex](https://toolindex.org/).
