@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/schedule-collision",
+  "title": "Schedule Collision",
+  "description": "Analyze schedule collision inputs with a free preview and optional x402 API.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/gptenv/schedule-collision",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gptenv-x402-catalog.defcronyke.workers.dev/utilities/schedule-collision/mcp"
+    }
+  ]
+}
